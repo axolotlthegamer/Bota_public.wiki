@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/953039620130627635/1207769590315089970/RedSword.png?ex=65e0da15&is=65ce6515&hm=e4ed9178bc75bab026f4380bf83dce9c08fa6ad5ccf7a7ca217d836bac5cd7e6&)One of the main 
