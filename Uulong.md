@@ -1,3 +1,7 @@
+
+![image](https://github.com/axolotlthegamer/Bota_public/assets/122992808/95391c12-c13d-464a-875a-5ce46be9bbb4)
+
+
 Uulongs are a docile species native to the hazel fields biomes. 
 
 Appearance: 
